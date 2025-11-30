@@ -1,0 +1,7 @@
+{
+  "name": "AgriMind - AI Farm Management",
+  "description": "An all-in-one AI-powered platform for farmers. Monitor weather, soil data, disease risks, and get smart crop rotation advice powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
